@@ -1,29 +1,66 @@
 import json
 from datetime import datetime
 from pathlib import Path
-"""This is what I have so far. I did not like how I previously had this code set up. I am now figuring out how I want my data
- from the games to be stored. I want to use a user ID for games instead of entering a name because blackjack doesn't ask
-  for player names. """
+
 BASE_DIR = Path(__file__).resolve().parent
 
 GAME_DATA = BASE_DIR / "blackjack_data.txt"
 ERROR_LOG = BASE_DIR / "error.txt"
-#TODO record and log errors info
 
-def show_game_data():
+def _load_json(path, default):
+    if not path.exists():
+        return default
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except(OSError, json.JSONDecodeError) as error:
+        log_error(error)
+        return default
 
-def save_game_data():
+def _save_json(path, data):
+    try:
+        path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+        return True
+    except OSError as error:
+        log_error(error)
+        return False
 
-def create_game_data(game_data):
-    games = load_game_logs():
-    game_logs = game_data_copy()
-""""work in progress"""
+def show_game_log():
+    games = _load_json(GAME_DATA, [])
+    return games
 
-def write_game_data(games):
+def create_game_log(game_log):
+    games = show_game_log()
+    games.append(game_log)
 
-def update_game
+    return _save_json(GAME_DATA, games)
 
-def log error:
+def update_game_log(game_id, updated_data):
+    games = show_game_log()
+
+    for game_log in games:
+        if game_log.get("game_id") == game_id:
+            game_log.update(updated_data)
+            return _save_json(GAME_DATA, games)
+    return False
+
+def delete_game_log(game_id):
+    games = show_game_log()
+    updated_games = []
+
+    for game_log in games:
+        if game_log.get("game_id") != game_id:
+            updated_games.append(game_log)
+    return _save_json(GAME_DATA, updated_games)
+
+def log_error(error):
+    try:
+        with open(ERROR_LOG, "a", encoding = "utf-8") as file:
+            file.write(f"{datetime.now()}: {error}\n")
+    except OSError:
+        print("Unable to write to error log.")
+
+def log_validation_error(error):
+    log_error(f"Bet error: {error}")
 
 
 

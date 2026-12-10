@@ -1,0 +1,219 @@
+[
+  {
+    "game_id": "20261209_153915_743793",
+    "timestamp": "2026-12-09T15:39:15.743863",
+    "bet": 5.0,
+    "status": "LOSS",
+    "player_score": 15,
+    "dealer_score": 19,
+    "final_balance": 95.0
+  },
+  {
+    "game_id": "20261209_161455_734496",
+    "timestamp": "2026-12-09T16:14:55.734555",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_161504_642017",
+    "timestamp": "2026-12-09T16:15:04.642078",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 17,
+    "dealer_score": 25,
+    "final_balance": 100.0
+  },
+  {
+    "game_id": "20261209_162658_781653",
+    "timestamp": "2026-12-09T16:26:58.781707",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_162703_583101",
+    "timestamp": "2026-12-09T16:27:03.583199",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 20,
+    "dealer_score": 18,
+    "final_balance": 112.5
+  },
+  {
+    "game_id": "20261209_162713_677418",
+    "timestamp": "2026-12-09T16:27:13.677482",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 12,
+    "dealer_score": 26,
+    "final_balance": 105.0
+  },
+  {
+    "game_id": "20261209_162721_173694",
+    "timestamp": "2026-12-09T16:27:21.173762",
+    "bet": 5.0,
+    "status": "LOSS",
+    "player_score": 19,
+    "dealer_score": 21,
+    "final_balance": 100.0
+  },
+  {
+    "game_id": "20261209_174414_364855",
+    "session_token": "Session_20261209_174407",
+    "timestamp": "2026-12-09T17:44:14.364914",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 13,
+    "dealer_score": 24,
+    "final_balance": 105.0
+  },
+  {
+    "game_id": "20261209_174419_895685",
+    "session_token": "Session_20261209_174407",
+    "timestamp": "2026-12-09T17:44:19.895751",
+    "bet": 5.0,
+    "status": "TIE",
+    "player_score": 20,
+    "dealer_score": 20,
+    "final_balance": 105.0
+  },
+  {
+    "game_id": "20261209_174435_702318",
+    "session_token": "Session_20261209_174434",
+    "timestamp": "2026-12-09T17:44:35.702381",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_175939_637685",
+    "session_token": "Session_20261209_175919",
+    "timestamp": "2026-12-09T17:59:39.637748",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 7,
+    "dealer_score": 22,
+    "final_balance": 105.0
+  },
+  {
+    "game_id": "20261209_175944_215258",
+    "session_token": "Session_20261209_175943",
+    "timestamp": "2026-12-09T17:59:44.215336",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_183657_998893",
+    "session_token": "Session_20261209_183653",
+    "timestamp": "2026-12-09T18:36:57.998957",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_183929_243448",
+    "session_token": "Session_20261209_183928",
+    "timestamp": "2026-12-09T18:39:29.243524",
+    "bet": 5.0,
+    "status": "LOSS",
+    "player_score": 11,
+    "dealer_score": 17,
+    "final_balance": 95.0
+  },
+  {
+    "game_id": "20261209_183937_301723",
+    "session_token": "Session_20261209_183928",
+    "timestamp": "2026-12-09T18:39:37.301785",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_183945_789717",
+    "session_token": "Session_20261209_183928",
+    "timestamp": "2026-12-09T18:39:45.789774",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_184101_536521",
+    "session_token": "Session_20261209_184100",
+    "timestamp": "2026-12-09T18:41:01.536568",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_184107_330663",
+    "session_token": "Session_20261209_184100",
+    "timestamp": "2026-12-09T18:41:07.330743",
+    "bet": 5.0,
+    "status": "LOSS",
+    "player_score": 14,
+    "dealer_score": 20,
+    "final_balance": 90.0
+  },
+  {
+    "game_id": "20261209_184112_210777",
+    "session_token": "Session_20261209_184100",
+    "timestamp": "2026-12-09T18:41:12.210840",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_184115_806936",
+    "session_token": "Session_20261209_184100",
+    "timestamp": "2026-12-09T18:41:15.807000",
+    "bet": 5.0,
+    "status": "LOSS",
+    "player_score": 19,
+    "dealer_score": 21,
+    "final_balance": 92.5
+  },
+  {
+    "game_id": "20261209_184841_224596",
+    "session_token": "Session_20261209_184840",
+    "timestamp": "2026-12-09T18:48:41.224657",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_185556_664361",
+    "session_token": "Session_20261209_185555",
+    "timestamp": "2026-12-09T18:55:56.664416",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 17,
+    "dealer_score": 23,
+    "final_balance": 105.0
+  },
+  {
+    "game_id": "20261209_190757_978941",
+    "session_token": "Session_20261209_190755",
+    "timestamp": "2026-12-09T19:07:57.978997",
+    "bet": 5.0,
+    "status": "WIN",
+    "player_score": 21,
+    "dealer_score": 20,
+    "final_balance": 105.0
+  },
+  {
+    "game_id": "20261209_190810_324545",
+    "session_token": "Session_20261209_190755",
+    "timestamp": "2026-12-09T19:08:10.324615",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  },
+  {
+    "game_id": "20261209_190816_322698",
+    "session_token": "Session_20261209_190755",
+    "timestamp": "2026-12-09T19:08:16.322762",
+    "bet": 5.0,
+    "status": "LOSS",
+    "player_score": 19,
+    "dealer_score": 20,
+    "final_balance": 107.5
+  },
+  {
+    "game_id": "20261209_190823_942957",
+    "session_token": "Session_20261209_190755",
+    "timestamp": "2026-12-09T19:08:23.943024",
+    "bet": 5.0,
+    "status": "IN_PROGRESS"
+  }
+]

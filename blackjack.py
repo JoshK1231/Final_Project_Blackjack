@@ -4,6 +4,7 @@ DEALER_STAND = 17
 CARDS = ("2","3","4","5","6","7","8","9","10","Jack","Queen","King", "Ace")
 SUIT = ("Clubs", "Spades", "Hearts", "Diamonds")
 import random
+import data_store
 
 def make_deck():
     deck = []
@@ -20,8 +21,10 @@ def buy_in():
                 return bet
             else:
                 print("Buy in must be at least $5")
+                data_store.log_validation_error("Buy in below $5")
         except ValueError:
             print("Please enter a valid amount")
+            data_store.log_validation_error("Invalid buy in amount")
 def deal_deck(deck, hand):
     """should deal 2 cards to your hand"""
     for card in range(2):
@@ -68,6 +71,7 @@ def players_turn(deck, players_hand, dealers_hand):
             break
         else:
             print("Invalid. Enter either hit or stand.")
+            data_store.log_validation_error("Entered something other than hit/stand")
     
     return players_hand
 def dealers_turn(deck,dealers_hand):
